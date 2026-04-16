@@ -1,6 +1,6 @@
-# NOTION Protocol Implementation Reality in This Codebase
+# NOTION Protocol Implementation Reality in The Codebase
 
-This document explains how NOTION is actually implemented in this repository, what is fully implemented, what is conditional, and what should be described carefully.
+This document explains how NOTION is actually implemented in the repository, what is fully implemented, what is conditional, and what should be described carefully.
 
 ## 0. Executive View (High-Level)
 
